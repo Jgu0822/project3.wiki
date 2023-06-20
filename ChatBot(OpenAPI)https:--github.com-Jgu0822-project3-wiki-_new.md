@@ -23,3 +23,6 @@
 3. '버스번호'+'버스' 입력시 1차로 버스가 있으면 2차로 버스번호검색
 4. 버스번호가 DB에 저장되어 있으면 문의한 버스의 노선을 출력
 ```
+![20230620_184438_1](https://github.com/Jgu0822/project3/assets/116870666/26af2caf-de36-480c-b93b-54953c8a6139)
+![20230620_184438_2](https://github.com/Jgu0822/project3/assets/116870666/36701a81-462c-431e-a8a7-f0cf83615aa0)
+#### 버스 챗봇 시연 <a href="https://drive.google.com/file/d/1u_ZJn6To3-jhnj2KW9-BIWV0hX6aXhw4/view?usp=drive_link">동영상 - 링크 이동</a><br>
