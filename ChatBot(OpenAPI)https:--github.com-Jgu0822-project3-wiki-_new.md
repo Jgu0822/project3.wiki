@@ -14,3 +14,4 @@
 4. 지역이 DB에 저장되어 있으면 문의한 지역의 날씨를 출력
 ```
 ![날씨 ChatBot 구조](https://github.com/Jgu0822/project3/assets/116870666/638bea8b-0067-4351-9be5-53a73f0d05b9)
+#### 날씨 챗봇 시연 <a href="https://drive.google.com/file/d/1Hl2spc64Xdv7ZAmgwdhROk0WrYie0ylR/view?usp=drive_link">동영상 - 링크 이동</a><br>
