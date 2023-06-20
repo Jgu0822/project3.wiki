@@ -1,12 +1,8 @@
 ## 🤖 ChatBot(Komoran + OpenAPI)
 - 한국어 형태소 분석기 코모란(Komoran) 사용 <br>
-- Weather API를 활용한 챗봇 구현
-- 공공데이터 포탈의 Bus API를 활용한 챗봇 구현
-
-
 ![20230620_183544_1](https://github.com/Jgu0822/project3/assets/116870666/2fd09b02-2077-4d17-931a-1e97ea82265a)
 
-
+- Weather API를 활용한 챗봇 구현
 ```
 1. 날씨를 알고 싶은 지역을 입력
 2. 날씨 API를 사용해서 입력된 지역의 날씨를 DB에 저장
@@ -16,6 +12,7 @@
 ![날씨 ChatBot 구조](https://github.com/Jgu0822/project3/assets/116870666/638bea8b-0067-4351-9be5-53a73f0d05b9)
 #### 날씨 챗봇 시연 <a href="https://drive.google.com/file/d/1Hl2spc64Xdv7ZAmgwdhROk0WrYie0ylR/view?usp=drive_link">동영상 - 링크 이동</a><br>
 
+- 공공데이터 포탈의 Bus API를 활용한 챗봇 구현
 ```
 ⚠️ 구현시 오류로 인해서 DB에 저장을 하지 않고 바로 출력으로 변경
 1. 버스노선을 알고 싶은 버스를 입력
