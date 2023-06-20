@@ -15,3 +15,11 @@
 ```
 ![날씨 ChatBot 구조](https://github.com/Jgu0822/project3/assets/116870666/638bea8b-0067-4351-9be5-53a73f0d05b9)
 #### 날씨 챗봇 시연 <a href="https://drive.google.com/file/d/1Hl2spc64Xdv7ZAmgwdhROk0WrYie0ylR/view?usp=drive_link">동영상 - 링크 이동</a><br>
+
+```
+⚠️ 구현시 오류로 인해서 DB에 저장을 하지 않고 바로 출력으로 변경
+1. 버스노선을 알고 싶은 버스를 입력
+2. 버스 API를 사용해서 입력된 버스의 노선을 DB에 저장
+3. '버스번호'+'버스' 입력시 1차로 버스가 있으면 2차로 버스번호검색
+4. 버스번호가 DB에 저장되어 있으면 문의한 버스의 노선을 출력
+```
